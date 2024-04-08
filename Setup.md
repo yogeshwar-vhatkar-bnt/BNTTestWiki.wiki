@@ -30,27 +30,47 @@
 
 > Gradle for Java
 
-Image
+![Plugin](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/Ext1.jpg)
 
 * Java settings in VS Code
 
 After Plugins installation You can see the options Enable for creating java project
 
-![Plugin](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/Ext1.jpg)
+![Options](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/Opt2.jpg)
 
 Select New Java Project and you can see all the framework are available for the development, for example.
 
-Image
+![JP3](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/JP3.jpg)
 
 
 If you select Spring framework then you must install plugins from marketplace same for Quarkus as well as Micronaut.
 
-Image
+![FW4](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/FW4.jpg)
+![SBT5](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/SBT5.jpg)
 
 Also, in VS Code we have to set a classpath of JDK version so for that we must go
 
 Settings Gear Icon-> settings ->search for “Java Home”->put JDK Path in Java Home bar Or open edit in settings.json options and insert path as follows in java.home
 
-Imqges
+![Path6](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/Path6.jpg)
+![JH7](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/JH7.jpg)
+![WV8](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/WV8.jpg)
+
+## PostgreSQL
+1. Download PostgreSQL latest version [postgresql-download](https://www.postgresql.org/download/) 
+2. Click On installer and set the location for installation 
+3. Make sure that you have checked all the following component installation as below 
+
+![PS1](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/PS1.jpg)
+
+4. Open the pgadmin 4 Application where you can set the master password as below
+
+![PS2](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/PS2.jpg)
+
+5. To add new server, we need to press NEW SERVER where you can create a server for database
+And must set the password for that host is by default localhost port 5433 and default server username is PostgreSQL as shown below
+
+![PS3](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/PS3.jpg)
+
 
 ***
