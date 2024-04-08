@@ -1,6 +1,6 @@
 # Home
 
-Link
+[Home](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/wiki)
 
 
 # Dev Environment 
