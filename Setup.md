@@ -1,8 +1,8 @@
 # Software and Prerequisite
 
-1. Java 21 setup
-2. VS Code Setup
-3. Postgre SQL
+1. Java 21
+2. VS Code
+3. PostgreSQL
 
 
 ***
@@ -12,8 +12,10 @@
 2. Open environment variables ->System variable
 3. We have to make changes in two properties Path and JAVA_HOME 
 > PATH-” C:\Program Files\Java\jdk-21\bin”
-> JAVA_HOME: - parent Path of bin “C:\Program Files\Java\jdk-21” 
-4.Note: If You have previous version of the JDK in system you must put JDK21 path before the previous version path only then it will take JDK21.
+
+> JAVA_HOME: - parent Path of bin “C:\Program Files\Java\jdk-21”
+
+4. Note: If You have previous version of the JDK in system you must put JDK21 path before the previous version path only then it will take JDK21.
 
 
 ***
