@@ -36,7 +36,7 @@ Image
 
 After Plugins installation You can see the options Enable for creating java project
 
-Image
+![Plugin](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/blob/main/images/Ext1.jpg)
 
 Select New Java Project and you can see all the framework are available for the development, for example.
 
