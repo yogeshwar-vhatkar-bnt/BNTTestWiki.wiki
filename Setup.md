@@ -19,3 +19,38 @@
 
 
 ***
+## VS Code Setup
+1. Download VS Code for windows 64 [VS Code](https://code.visualstudio.com/download)
+2. While installing the VS code make Sure that you checked the open with code option. 
+3. After Installation we must make some configuration as followed
+
+* Required plugins for the development of the java code 
+
+> Extension Pack for Java (test runner, intellicode ,debugger , maven all plugin comes along with it). 
+
+> Gradle for Java
+
+Image
+
+* Java settings in VS Code
+
+After Plugins installation You can see the options Enable for creating java project
+
+Image
+
+Select New Java Project and you can see all the framework are available for the development, for example.
+
+Image
+
+
+If you select Spring framework then you must install plugins from marketplace same for Quarkus as well as Micronaut.
+
+Image
+
+Also, in VS Code we have to set a classpath of JDK version so for that we must go
+
+Settings Gear Icon-> settings ->search for “Java Home”->put JDK Path in Java Home bar Or open edit in settings.json options and insert path as follows in java.home
+
+Imqges
+
+***
