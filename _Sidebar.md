@@ -5,5 +5,5 @@
 
 # Dev Environment 
 
-[Setup]
+[Setup](https://github.com/yogeshwar-vhatkar-bnt/BNTTestWiki/wiki/Setup)
 
